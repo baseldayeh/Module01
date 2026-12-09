@@ -1,0 +1,15 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Give Helena a firm launch quantity of 1,500, offer a call and discuss a separate delivery of up to 300 more one week after launch, subject to agreement. | Lumio project manager | Reply today and hold the call in the next few days (proposed within 2 days). |
+| Confirm the first shipment of 1,500 globes to Aiko and settle whether the extra 300 will be ordered and booked separately. | Lumio project manager, with Thomas and Kofi | Within 4 days from today to protect the carrier slot. |
+| Book the carrier slot for the first shipment and arrange separate transport if the extra batch is agreed. | Aiko Nguyen | Protect the first slot within 4 days. Agree the second booking deadline if the client accepts. |
+| Send Marek a concise status update with launch risks and the recommended quantities. | Lumio project manager | Before 09:00 in 2 days. |
+| Send Helena the renders for all three lamps in matt brass. | Sofia Reyes | In 3 days. |
+| Confirm the packaging files deadline and print cutoff with Thomas, agree the client approval timing with Helena and brief Sofia. | Lumio project manager, with Thomas and Helena | Start today. Confirm timings before artwork is released for print. |
+| Update packaging artwork using Bazar Betelgeuse's new logo and guidelines, then send the proof for Helena's approval. | Sofia Reyes | First proof in 5 days (proposed). Confirm the final file deadline with production and obtain Helena's approval before printing. |
+| Review the new-logo packaging proof and approve it or return changes. | Helena Brandt | Review date to agree before the print cutoff. |
+| Finish the three matt brass prototypes and arrange delivery or a review with Helena. | Thomas Petit (production) and Lumio project manager (client handoff) | Prototypes ready in 9 days. Handoff timing to agree. |
+| Deliver the first 1,500 globes to Lumio's Light City site. | Kofi Mensah / Santraginus Glass | In 21 days. |
+| Confirm the client's warehouse receiving cutoff and store rollout time. Check the nominal warehouse arrival in 38 days against the fixed 35-shop launch in 42 days and flag any slippage. | Lumio project manager, Thomas Petit and Aiko Nguyen | Review now and report before Marek's committee. Monitor through launch. |
+| Assemble the first 1,500 lamps and deliver them to the client's warehouses. | Thomas Petit (assembly) and Aiko Nguyen (transport) | Allow 14 days to assemble after globe receipt and 3 days for transport. Protect the fixed launch in 42 days. |
+| If accepted, confirm the order for 300 extra units, receive the extra globes and schedule a separate lamp delivery. | Lumio project manager, Kofi Mensah, Thomas Petit and Aiko Nguyen | Extra globes one week after the first batch (in 28 days on the current plan). Separate lamp delivery target one week after launch. |
